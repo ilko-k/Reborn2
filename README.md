@@ -1,3 +1,4 @@
+
 ## The firwmare
 This is a custom build based on the Marlin firwmare for the FlyingBear Reborn2 3D printer.
 
@@ -5,7 +6,7 @@ This is a custom build based on the Marlin firwmare for the FlyingBear Reborn2 3
 Compared to the stock fw, this one has *Junction Deviation* and *Linear Advance* enabled by default. The menu has been reordered and there are a few macros that are quickly reachable.
 
 ## Important note
-Be aware that this fw uses the built-in *COLOR_UI* interface (aka Marlin mode) so **Wi-Fi is not working**. As an alternative, you can connect your PC to your machine with Octoprint, like I do.
+Be aware that this fw uses the built-in *COLOR_UI* interface (aka Marlin mode) so <span style="color:red">**Wi-Fi is not working**</span>. As an alternative, you can connect your PC to your machine with Octoprint, like I do.
 
 ## Preview
 Bootscreen
