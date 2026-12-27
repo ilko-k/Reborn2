@@ -21,6 +21,7 @@
 
 # custom
 .release
+_Shortcuts.cmd
 
 # Generated files
 _Version.h
