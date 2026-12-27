@@ -6,3 +6,13 @@ Compared to the stock fw, this one has *Junction Deviation* and *Linear Advance*
 
 ## Important note
 Be aware that this fw uses the built-in *COLOR_UI* interface (aka Marlin mode) so **Wi-Fi is not working**. As an alternative, you can connect your PC to your machine with Octoprint, like I do.
+
+## Preview
+Bootscreen
+<p><img src="https://i.postimg.cc/bvBHpcVF/TFT-Bootscreen.jpg" alt="Reborn2 boot logo"></p>
+
+Main screen
+<p><img src="https://i.postimg.cc/rmRGpn7G/TFT-Main.jpg" alt="Status screen"></p>
+
+Menu
+<p><img src="https://i.postimg.cc/hjQ8GyNL/TFT-Menu.jpg" alt="Main menu"></p>
